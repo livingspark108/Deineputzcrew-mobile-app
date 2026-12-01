@@ -1,7 +1,7 @@
 import 'dart:io';
 
 class AppMetadata {
-  static const String appVersion = '4.5';
+  static const String appVersion = '4.6';
 
   static String get mobileType => Platform.isIOS ? 'ios' : 'android';
 
